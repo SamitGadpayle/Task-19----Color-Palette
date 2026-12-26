@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Colour Palette Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>
+            <i class="fa-solid fa-palette"></i>
+            Colour Palette Generator
+        </h1>
+
+        <p>Generate, lock and copy beautiful colour combinations.</p>
+    </header>
+
+    <main id="palette" class="palette">
+        <!-- Colours generated using JavaScript -->
+    </main>
+
+    <footer>
+        <button id="generateBtn">
+            <i class="fa-solid fa-shuffle"></i>
+            Generate Palette
+        </button>
+
+        <p>Press <kbd>Spacebar</kbd> to generate new colours.</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status">
+        Colour copied!
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

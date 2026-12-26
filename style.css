@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fa;
+    color: #202038;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 25px 15px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #25254a;
+}
+
+header h1 i {
+    color: #7c3aed;
+}
+
+header p {
+    font-size: 15px;
+    color: #666;
+}
+
+/* Colour Palette */
+
+.palette {
+    display: flex;
+    flex: 1;
+    min-height: 60vh;
+}
+
+.colour-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 25px 10px;
+    transition: background-color 0.3s ease;
+    gap: 12px;
+    min-width: 0;
+}
+
+/* Colour Information */
+
+.colour-info {
+    text-align: center;
+    width: 100%;
+}
+
+.hex-code {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.rgb-code {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Copy and Lock Buttons */
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.controls button {
+    border: 1px solid currentColor;
+    background: rgba(255, 255, 255, 0.15);
+    color: inherit;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.controls button:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateY(-3px);
+}
+
+.lock-btn.locked {
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px solid currentColor;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.08);
+}
+
+#generateBtn {
+    background: #6c3df4;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#generateBtn:hover {
+    background: #5025c9;
+    transform: scale(1.04);
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #666;
+}
+
+kbd {
+    background: #eeeeee;
+    padding: 4px 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Copy Notification */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 100;
+}
+
+.toast.show {
+    opacity: 1;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .hex-code {
+        font-size: 19px;
+    }
+
+    .rgb-code {
+        font-size: 12px;
+    }
+
+    .controls button {
+        padding: 8px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    .palette {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .colour-card {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 20px;
+        min-height: 95px;
+    }
+
+    .colour-info {
+        text-align: left;
+        width: auto;
+    }
+
+    .hex-code {
+        font-size: 21px;
+    }
+
+    .controls {
+        gap: 6px;
+    }
+
+    #generateBtn {
+        font-size: 16px;
+        width: 100%;
+    }
+}
